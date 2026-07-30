@@ -4,6 +4,7 @@
 # Persistent data
 postgres_data/
 n8n_data/
+pgadmin_data/
 
 # Backups
 backups/
