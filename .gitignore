@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Persistent data
+postgres_data/
+n8n_data/
+
+# Backups
+backups/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
